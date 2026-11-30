@@ -1,0 +1,13 @@
+{
+  "name": "andijon-kvartira-server",
+  "version": "1.0.0",
+  "description": "Andijon Kvartira — e’lonlar uchun server (API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED",
+  "private": true
+}
